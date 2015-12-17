@@ -3,6 +3,7 @@
 
 
 Software Design Final Project Proposal
+
 Soeun Kim, Younghwa Kim, Jong Woo Nam, and Jake (Yoontae) Jung
 
 
