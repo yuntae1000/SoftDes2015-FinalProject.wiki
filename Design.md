@@ -1,37 +1,33 @@
-Design
-
-
-
-Problem: 
+**1. Problem: **
 Suppose you are hosting a party for some number of people. You know what and how many servings of the dishes you would want to cook, but have limited amount of spending, and would like to know how much it would cost to cook the dishes you want.
 
 Our project allows the users to simply type in the name of dish they want to cook and the amount of servings, and automatically get the cost, and places you can shop for the ingredients in the most cost effective manner.
 
 Several questions needs to be answered in order for our project to run successfully:
 
-what is the recipe?
-what ingredients are necessary?
-How much of each ingredient do you need?
-How much are the ingredients?
-Where can you get the ingredients?
-What is the most cost-efficient way of getting the ingredients?
+_what is the recipe?_
+_what ingredients are necessary?_
+_How much of each ingredient do you need?_
+_How much are the ingredients?_
+_Where can you get the ingredients?_
+_What is the most cost-efficient way of getting the ingredients?_
 
-Solutions:
+**2.Solutions:**
 Here are the solutions to questions stated above:
 
 Searching for recipe:
+***
+1) search for all recipes online, combine them to a single unified version
+_pro:_ Extensive, 
+_con:_ Not easy to implement, computationally expensive
 
-search for all recipes online, combine them to a single unified version
-pro: Extensive, 
-
-con: Not easy to implement, computationally expensive
-
-search for only several recipes available in some websites -> provide users choices on what recipe they want to use
-pro: Easy to implement
-
-con: Not as extensive
+2) search for only several recipes available in some websites -> provide users choices on what recipe they want to use
+_pro:_ Easy to implement
+_con:_ Not as extensive
 
 Searching/calculating how much ingredients are needed:
+***
+
 To get the data, we will extract the ingredients part and make the dictionary like {‘ingredient1’: [amount, unit], ‘ingredient2’: [amount, unit], …}. From this dictionary we will search the price for each ingredients in online market websites. To get the total price, multiply the number of people who eat and the sum of the common price.
 
 Where can you get the ingredients?
